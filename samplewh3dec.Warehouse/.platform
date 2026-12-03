@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Warehouse",
+    "displayName": "samplewh3dec",
+    "description": ""
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e7f80cd5-320e-bbfe-4a65-2d89e399df0a"
+  }
+}
